@@ -1,6 +1,6 @@
 ---
 title: "TABVLA DECLINATIONVM：拉丁语名词变格表"
-date: 2026-04-09
+date: 2026-04-22
 categories: []
 tags: [语言, Lingua Latina, 语法]
 author: [itpyi]
